@@ -1,0 +1,27 @@
+{
+  "name": "profit-share-hardhat-ts",
+  "version": "1.0.0",
+  "description": "2xSwap profit-share threshold model test task (Hardhat + TypeScript).",
+  "scripts": {
+    "test": "hardhat test",
+    "test:gas": "node -e \"process.env.REPORT_GAS='true'; require('child_process').exec('npx hardhat test', (e,o)=>console.log(o))\"",
+    "compile": "hardhat compile",
+    "clean": "hardhat clean",
+    "lint": "echo \"no lint configured\""
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@typechain/ethers-v6": "^0.5.1",
+    "@typechain/hardhat": "^9.0.0",
+    "@types/chai": "^4.3.5",
+    "@types/mocha": "^10.0.1",
+    "@types/node": "^20.0.0",
+    "chai": "^4.3.10",
+    "ethers": "^6.13.0",
+    "hardhat": "^2.22.0",
+    "hardhat-gas-reporter": "^1.0.8",
+    "ts-node": "^10.9.2",
+    "typechain": "^8.3.2",
+    "typescript": "^5.4.0"
+  }
+}
